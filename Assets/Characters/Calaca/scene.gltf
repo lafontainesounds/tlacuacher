@@ -1,0 +1,228 @@
+{
+  "accessors": [
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 53817,
+      "max": [
+        0.05205155164003372,
+        0.00011582903971429914,
+        0.02738739736378193
+      ],
+      "min": [
+        -0.020655617117881775,
+        -0.07447372376918793,
+        -0.036260440945625305
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 645804,
+      "componentType": 5126,
+      "count": 53817,
+      "max": [
+        0.9999480247497559,
+        0.9999997615814209,
+        0.9999502897262573
+      ],
+      "min": [
+        -0.999954104423523,
+        -0.9999708533287048,
+        -0.9999040365219116
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 53817,
+      "max": [
+        1.0,
+        1.0,
+        0.766061544418335,
+        1.0
+      ],
+      "min": [
+        -1.0,
+        -1.0,
+        -0.943087100982666,
+        1.0
+      ],
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 53817,
+      "max": [
+        0.9997425079345703,
+        0.9899901151657104
+      ],
+      "min": [
+        0.000244140625,
+        0.00026138557586818933
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "componentType": 5125,
+      "count": 294228,
+      "type": "SCALAR"
+    }
+  ],
+  "asset": {
+    "extras": {
+      "author": "JPDV (https://sketchfab.com/JPDV)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/day-of-the-dead-skull-3f25433162f84c73a3a5ff6cd20097ae",
+      "title": "Day of the Dead Skull"
+    },
+    "generator": "Sketchfab-16.15.0",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 1176912,
+      "name": "floatBufferViews",
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 430536,
+      "byteOffset": 1176912,
+      "byteStride": 8,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1291608,
+      "byteOffset": 1607448,
+      "byteStride": 12,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 861072,
+      "byteOffset": 2899056,
+      "byteStride": 16,
+      "name": "floatBufferViews",
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 3760128,
+      "uri": "scene.bin"
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/DayofDeadSkull_Model_8_u1_v1_baseColor.jpeg"
+    },
+    {
+      "uri": "textures/DayofDeadSkull_Model_8_u1_v1_normal.jpeg"
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "name": "DayofDeadSkull_Model_8_u1_v1",
+      "normalTexture": {
+        "index": 1
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.48988353200468016
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Object_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 0,
+            "TANGENT": 2,
+            "TEXCOORD_0": 3
+          },
+          "indices": 4,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1
+      ],
+      "matrix": [
+        -0.9374735951423645,
+        0.07855476438999169,
+        0.33907589316368103,
+        0.0,
+        -0.03460191562771797,
+        -0.990406334400177,
+        0.13378348946571328,
+        0.0,
+        0.34633225202560425,
+        0.11368580907583216,
+        0.9311978816986084,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Sketchfab_model"
+    },
+    {
+      "children": [
+        2
+      ],
+      "name": "DayofDeadSkull_Model_8.obj.cleaner.materialmerger.gles"
+    },
+    {
+      "mesh": 0,
+      "name": "Object_2"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Sketchfab_Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ]
+}

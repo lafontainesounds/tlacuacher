@@ -1,0 +1,11 @@
+Model Information:
+* title:	Day of the Dead Skull
+* source:	https://sketchfab.com/3d-models/day-of-the-dead-skull-3f25433162f84c73a3a5ff6cd20097ae
+* author:	JPDV (https://sketchfab.com/JPDV)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Day of the Dead Skull" (https://sketchfab.com/3d-models/day-of-the-dead-skull-3f25433162f84c73a3a5ff6cd20097ae) by JPDV (https://sketchfab.com/JPDV) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
